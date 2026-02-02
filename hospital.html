@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select Hospital</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-image: url("https://eclypses.com/wp-content/uploads/2023/10/healthcare-stats-scaled.jpg");
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            color: #ffffff; /* Adjusted for better contrast */
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 28px;
+            font-weight: 600;
+        }
+
+        form {
+            background-color: rgba(255, 255, 255, 0.8); /* Semi-transparent white for better readability */
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            max-width: 400px;
+            width: 100%;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-bottom: 10px;
+            color: #333333; /* Dark color for better readability */
+        }
+
+        select {
+            width: 100%;
+            padding: 12px;
+            border-radius: 8px;
+            border: 1px solid #cccccc;
+            margin-bottom: 20px;
+            font-size: 16px;
+            background-color: #ffffff; /* White background for the select box */
+        }
+
+        select:focus {
+            border-color: #007bff;
+            outline: none;
+        }
+
+        input[type="submit"] {
+            background-color: #4CAF50;
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            width: 100%;
+            transition: background-color 0.3s;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #45a049;
+        }
+
+        .back-button {
+            display: block;
+            background-color: #007bff;
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            text-align: center;
+            margin-top: 20px;
+            transition: background-color 0.3s;
+        }
+
+        .back-button a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .back-button:hover {
+            background-color: #0056b3;
+        }
+
+        .back-button:active {
+            background-color: #004494;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h1>Select Your Hospital</h1>
+        <form action="doctor.html" method="get">
+            <label for="hospital">Choose a hospital:</label>
+            <select id="hospital" name="hospital">
+                <option value="hospital1">Apollo Hospital</option>
+                <option value="hospital2">Lata Hospital</option>
+                <option value="hospital3">RK Hospital</option>
+                <option value="hospital4">Sunrise Children's Hospital</option>
+                <option value="hospital6">Sujatha Hospital</option>
+                <option value="hospital7">Seven Hills Hospital</option>
+                <option value="hospital8">KIMS Hospital</option>
+                <option value="hospital9">Care Hospital</option>
+                <option value="hospital10">Indus Hospital</option>
+                <option value="hospital11">Bharathi Hospital</option>
+                <option value="hospital12">Padma Sri Hospital</option>
+                <option value="hospital13">Samudra Hospital</option>
+                <option value="hospital15">Padmaja Hospital</option>
+                <option value="hospital16">Janani Hospital</option>
+                <option value="hospital17">Mahanthi Hospital</option>
+                <option value="hospital18">Rise Hospital</option>
+                <option value="hospital19">Shri Rama Hospital</option>
+                <option value="hospital20">Geetha Hospital</option>
+                <option value="hospital21">King George Hospital</option>
+                <option value="hospital22">Rapha Hospital</option>
+                <option value="hospital23">Pinnacle Hospital</option>
+                <option value="hospital24">Harshitha Hospital</option>
+                <option value="hospital25">Visakha Hospital</option>
+            </select>
+            <input type="submit" value="Submit">
+        </form>
+        <button class="back-button"><a href="login.html">BACK</a></button>
+    </div>
+</body>
+</html>
